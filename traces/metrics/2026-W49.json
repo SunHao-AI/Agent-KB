@@ -1,0 +1,154 @@
+{
+  "schema": 1,
+  "week": "2026-W49",
+  "since": "2026-11-30",
+  "until": "2026-12-06",
+  "generated_at": "2026-12-07T09:35:58+08:00",
+  "metrics": {
+    "window": {
+      "since": "2026-11-30",
+      "until": "2026-12-06"
+    },
+    "searches": 0,
+    "not_executed_count": 0,
+    "hit_rate": null,
+    "returned_total": 0,
+    "consumed_total": 0,
+    "consume_rate": null,
+    "consume_tracked_from": "2026-11-13",
+    "consume_tracked": false,
+    "pre_tracking_searches": 0,
+    "get_events": 0,
+    "layer_reads": {
+      "l1": {
+        "events": 0,
+        "observable": false,
+        "surface": "AGENTS.md",
+        "note": "宿主装载, kb 进程不参与, 无读取事件"
+      },
+      "l2": {
+        "events": 0,
+        "chars": 0,
+        "surface": "index.jsonl",
+        "declared": 0
+      },
+      "l3": {
+        "events": 0,
+        "ok_events": 0,
+        "chars": 0,
+        "surface": "entry.md",
+        "declared": 0
+      }
+    },
+    "layer_tracking_since": "2026-11-13",
+    "meta_only": {
+      "searches": 0,
+      "chars": 0,
+      "returned": 0
+    },
+    "meta_to_full": {
+      "searches": 0,
+      "chars": 0,
+      "returned": 0
+    },
+    "saved_chars_est": 0,
+    "saved_unknown_count": 0,
+    "overhead_chars": 0,
+    "by_caller": {},
+    "by_day": [],
+    "cold_start": true
+  },
+  "latency": {
+    "n": 0,
+    "p50_ms": null,
+    "p95_ms": null,
+    "avg_ms": null,
+    "max_ms": null
+  },
+  "zero_hit": {
+    "board": [],
+    "digested": 0,
+    "digest_rate": null
+  },
+  "callers": [
+    {
+      "caller": "flysee-video-setting",
+      "searches": 0,
+      "hit_rate": null,
+      "last_ts": "2026-11-25T15:13:31+08:00",
+      "stale": false,
+      "by_source": {},
+      "ext": []
+    },
+    {
+      "caller": "agent-kb",
+      "searches": 0,
+      "hit_rate": null,
+      "last_ts": "2026-11-24T14:22:34+08:00",
+      "stale": false,
+      "by_source": {},
+      "ext": []
+    },
+    {
+      "caller": "flysee_video_algorithm",
+      "searches": 0,
+      "hit_rate": null,
+      "last_ts": "2026-11-24T14:19:09+08:00",
+      "stale": false,
+      "by_source": {},
+      "ext": []
+    },
+    {
+      "caller": "tencentdb-agent-memory",
+      "searches": 0,
+      "hit_rate": null,
+      "last_ts": "2026-11-17T15:04:33+08:00",
+      "stale": true,
+      "by_source": {},
+      "ext": [
+        {
+          "source": "tdbm",
+          "ok": false,
+          "error": "URLError: <urlopen error timed out>"
+        }
+      ]
+    },
+    {
+      "caller": "docs",
+      "searches": 0,
+      "hit_rate": null,
+      "last_ts": "2026-11-17T14:58:21+08:00",
+      "stale": true,
+      "by_source": {},
+      "ext": []
+    },
+    {
+      "caller": "flysee_video_web",
+      "searches": 0,
+      "hit_rate": null,
+      "last_ts": "2026-11-16T18:21:25+08:00",
+      "stale": true,
+      "by_source": {},
+      "ext": []
+    },
+    {
+      "caller": ".agent-kb",
+      "searches": 0,
+      "hit_rate": null,
+      "last_ts": "2026-11-01T17:07:50+08:00",
+      "stale": true,
+      "by_source": {},
+      "ext": []
+    },
+    {
+      "caller": "kb-demo",
+      "searches": 0,
+      "hit_rate": null,
+      "last_ts": "2026-10-15T16:34:42+08:00",
+      "stale": true,
+      "by_source": {},
+      "ext": []
+    }
+  ],
+  "warns": []
+}
